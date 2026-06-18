@@ -1,11 +1,6 @@
 fastapi
 uvicorn
-crewai
-langchain-google-genai
-langchain-community
 google-generativeai
 python-dotenv
 pdfplumber
 python-multipart
-duckduckgo-search
-pydantic
